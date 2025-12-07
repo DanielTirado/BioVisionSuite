@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>LoginWindow</class>
+ <widget class="QWidget" name="LoginWindow">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>420</width><height>260</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Ingreso - Plataforma MDA</string>
+  </property>
+  <property name="styleSheet">
+   <string>
+     QWidget { background-color: #f0f2f5; }
+     QLineEdit {
+       padding: 8px;
+       border: 1px solid #999;
+       border-radius: 6px;
+       background: white;
+       font-size: 14px;
+     }
+     QPushButton {
+       background-color: #3b7ddd;
+       color: white;
+       padding: 8px;
+       border-radius: 6px;
+       font-weight: bold;
+     }
+   </string>
+  </property>
+  <layout class="QVBoxLayout">
+   <item>
+     <widget class="QLabel" name="label_title">
+       <property name="text"><string>Plataforma MDA</string></property>
+       <property name="alignment"><set>Qt::AlignCenter</set></property>
+       <property name="styleSheet"><string>font-size: 22px; font-weight: bold;</string></property>
+     </widget>
+   </item>
+   <item>
+     <widget class="QLineEdit" name="user_input">
+        <property name="placeholderText"><string>Usuario</string></property>
+     </widget>
+   </item>
+   <item>
+      <widget class="QLineEdit" name="pass_input">
+        <property name="placeholderText"><string>Contraseña</string></property>
+        <property name="echoMode"><enum>QLineEdit::Password</enum></property>
+      </widget>
+   </item>
+   <item>
+     <widget class="QPushButton" name="login_button">
+       <property name="text"><string>Ingresar</string></property>
+     </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1300</width>
+    <height>850</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Plataforma-MDA</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+    <item>
+     <widget class="QLabel" name="label_user">
+      <property name="text">
+       <string>Usuario:</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="loadButtonsLayout">
+      <item><widget class="QPushButton" name="btn_load_dicom"><property name="text"><string>Cargar DICOM</string></property></widget></item>
+      <item><widget class="QPushButton" name="btn_load_nifti"><property name="text"><string>Cargar NIFTI</string></property></widget></item>
+      <item><widget class="QPushButton" name="btn_load_png"><property name="text"><string>Cargar JPG/PNG</string></property></widget></item>
+      <item><widget class="QPushButton" name="btn_load_signal"><property name="text"><string>Cargar Señal MAT</string></property></widget></item>
+      <item><widget class="QPushButton" name="btn_load_csv"><property name="text"><string>Cargar CSV</string></property></widget></item>
+      <item><widget class="QPushButton" name="btn_capture"><property name="text"><string>Captura Webcam</string></property></widget></item>
+     <item><widget class="QPushButton" name="btn_logout"><property name="text"><string>Cerrar Sesión</string></property></widget></item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="dicomLayout">
+      <item>
+       <layout class="QVBoxLayout" name="axialLayout">
+        <item><widget class="QLabel" name="label_axial"><property name="text"><string>Axial</string></property></widget></item>
+        <item><widget class="QSlider" name="slider_axial"><property name="orientation"><enum>Qt::Horizontal</enum></property></widget></item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QVBoxLayout" name="coronalLayout">
+        <item><widget class="QLabel" name="label_coronal"><property name="text"><string>Coronal</string></property></widget></item>
+        <item><widget class="QSlider" name="slider_coronal"><property name="orientation"><enum>Qt::Horizontal</enum></property></widget></item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QVBoxLayout" name="sagitalLayout">
+        <item><widget class="QLabel" name="label_sagital"><property name="text"><string>Sagital</string></property></widget></item>
+        <item><widget class="QSlider" name="slider_sagital"><property name="orientation"><enum>Qt::Horizontal</enum></property></widget></item>
+       </layout>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QTableWidget" name="tableWidget"/>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

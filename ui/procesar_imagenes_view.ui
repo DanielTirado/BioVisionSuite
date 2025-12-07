@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ProcesarImagenesWindow</class>
+ <widget class="QMainWindow" name="ProcesarImagenesWindow">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>900</width><height>750</height></rect>
+  </property>
+  <property name="windowTitle"><string>Procesar Imagen</string></property>
+  <widget class="QWidget" name="centralwidget">
+    <layout class="QVBoxLayout">
+      <item>
+        <layout class="QHBoxLayout">
+          <item><widget class="QPushButton" name="btn_blur"><property name="text"><string>Suavizado</string></property></widget></item>
+          <item><widget class="QPushButton" name="btn_gray"><property name="text"><string>Escala de Grises</string></property></widget></item>
+          <item><widget class="QPushButton" name="btn_binary"><property name="text"><string>Binarizar</string></property></widget></item>
+          <item><widget class="QPushButton" name="btn_edges"><property name="text"><string>Bordes</string></property></widget></item>
+          <item><widget class="QPushButton" name="btn_erode"><property name="text"><string>Erosión</string></property></widget></item>
+          <item><widget class="QPushButton" name="btn_dilate"><property name="text"><string>Dilatación</string></property></widget></item>
+          <item><widget class="QPushButton" name="btn_restore"><property name="text"><string>Restaurar</string></property></widget></item>
+        </layout>
+      </item>
+      <item>
+        <widget class="QSplitter" name="splitter">
+          <property name="orientation"><enum>Qt::Vertical</enum></property>
+          <widget class="QLabel" name="label_preview">
+           <property name="minimumHeight"><number>350</number></property>
+           <property name="alignment"><set>Qt::AlignCenter</set></property>
+           <property name="frameShape"><enum>QFrame::Box</enum></property>
+          </widget>
+          <widget class="QTableWidget" name="tableWidget_proc"/>
+        </widget>
+      </item>
+      <item><widget class="QPushButton" name="btn_guardar"><property name="text"><string>Guardar Resultado</string></property></widget></item>
+      <item><widget class="QPushButton" name="btn_volver"><property name="text"><string>Volver</string></property></widget></item>
+    </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+</ui>
